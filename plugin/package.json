@@ -3,7 +3,7 @@
   "version": "0.15.3-alpha.1",
   "type": "module",
   "description": "Tylina document editor for DeepSeek Harness",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "exports": {
     ".": "./src/index.ts",
     "./package.json": "./package.json"

@@ -39,4 +39,4 @@ Your Harness provider owns model credentials and conversations. No Tylina accoun
 
 [Full guide and template gallery](https://github.com/tylina/dsh-tylina) · [Development and MCP setup](https://github.com/tylina/dsh-tylina/blob/main/docs/integration.md)
 
-Tylina is proprietary software. Third-party components, fonts, and templates retain their own licenses.
+Tylina is MIT-licensed open-source software. Third-party components, fonts, and templates retain their own licenses.

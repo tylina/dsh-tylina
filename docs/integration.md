@@ -234,7 +234,7 @@ checks the installed runtime identity before launching executables and reports m
 or unsupported platforms explicitly. It never launches another platform's binary or downloads executables
 from a mutable URL. Windows runtime packages use `.exe` names; POSIX executables retain execute permission.
 
-Licensing is inherited from Tylina (`UNLICENSED`); third-party notices are included separately.
+Tylina and this integration are MIT-licensed; third-party notices are included separately.
 Publishing preserves that existing license; it does not change the core source visibility.
 
 ## Native runtime distribution

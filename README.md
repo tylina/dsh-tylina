@@ -99,4 +99,6 @@ Harness provider. Tylina requires no account and adds no model proxy server.
 
 [Embed elsewhere with the SDK](https://www.npmjs.com/package/tylina-sdk) · [Development & builds](docs/integration.md#build-and-install) · [Connect MCP clients](docs/integration.md#mcp-clients) · [Report an issue](https://github.com/tylina/dsh-tylina/issues)
 
-<sub>Tylina is proprietary software. This repository provides the Harness integration; the core is distributed as compiled npm dependencies. Third-party templates and fonts retain their own licenses.</sub>
+## License
+
+[MIT](LICENSE). This repository provides the Harness integration; the [core source](https://github.com/tylina/tylina) is distributed through compiled npm packages. Third-party templates and fonts retain their own licenses.

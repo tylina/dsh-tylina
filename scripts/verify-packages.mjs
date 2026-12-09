@@ -26,6 +26,8 @@ for (const artifact of artifacts) {
   assert.equal(manifest.name, expected.name)
   assert.equal(manifest.version, expected.version)
   assert.equal(manifest.private, undefined)
+  assert.equal(manifest.license, "MIT")
+  assert.ok(names.includes("package/LICENSE"))
   for (const dependency of Object.values({ ...manifest.dependencies, ...manifest.peerDependencies, ...manifest.optionalDependencies })) {
     assert.ok(!URL.canParse(dependency) || dependency.startsWith('npm:'), 'Published dependencies must resolve through npm, including optional runtimes')
     assert.ok(!dependency.startsWith('workspace:') && !dependency.startsWith('file:') && !dependency.startsWith('link:'))

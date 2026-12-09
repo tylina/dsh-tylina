@@ -99,4 +99,6 @@ Tylina 不要求账号，也不提供中转模型服务器。
 
 [开发与构建](docs/integration.md#build-and-install) · [MCP 接入](docs/integration.md#mcp-clients) · [反馈问题](https://github.com/tylina/dsh-tylina/issues)
 
-<sub>Tylina 为专有软件；此仓库提供 Harness 集成，核心以编译后的 npm 依赖分发。第三方模板与字体保留各自许可。</sub>
+## 许可证
+
+[MIT](LICENSE)。此仓库提供 Harness 集成，[核心源码](https://github.com/tylina/tylina)已开源，并通过编译后的 npm 包分发。第三方模板与字体保留各自许可。
